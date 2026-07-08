@@ -1,0 +1,551 @@
+
+Action: file_editor create /app/site_microagulhamento/style.css --file-text "/* ==========================================================
+   SITE MICROAGULHAMENTO - Juliana Camargo
+   Colégio Gabriel de Lara - Matinhos/PR
+   ========================================================== */
+
+/* ---------- RESET E VARIÁVEIS ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rosa-suave: #f8e1e7;
+    --rosa-medio: #e8b4c0;
+    --rosa-escuro: #c97b8b;
+    --dourado: #c9a961;
+    --dourado-claro: #e8d5a8;
+    --branco: #ffffff;
+    --off-white: #fdf9f7;
+    --cinza-texto: #4a3f42;
+    --cinza-claro: #8a7c80;
+    --preto-suave: #2d2428;
+    --sombra: 0 4px 20px rgba(201, 123, 139, 0.15);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--off-white);
+    color: var(--cinza-texto);
+    line-height: 1.7;
+}
+
+/* ==========================================================
+   CABEÇALHO
+   ========================================================== */
+.cabecalho {
+    background-color: var(--branco);
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--sombra);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icone {
+    color: var(--dourado);
+    font-size: 26px;
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--preto-suave);
+    font-weight: 700;
+}
+
+.menu-nav {
+    display: flex;
+    gap: 25px;
+}
+
+.menu-nav a {
+    text-decoration: none;
+    color: var(--cinza-texto);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.menu-nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--dourado);
+    transition: width 0.3s ease;
+}
+
+.menu-nav a:hover {
+    color: var(--rosa-escuro);
+}
+
+.menu-nav a:hover::after {
+    width: 100%;
+}
+
+.acoes-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Pesquisa (lupa) */
+.pesquisa {
+    display: flex;
+    align-items: center;
+    background-color: var(--off-white);
+    border-radius: 25px;
+    padding: 6px 12px;
+    border: 1px solid var(--rosa-suave);
+    transition: border-color 0.3s;
+}
+
+.pesquisa:focus-within {
+    border-color: var(--rosa-escuro);
+}
+
+.pesquisa input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    color: var(--cinza-texto);
+    width: 160px;
+}
+
+.pesquisa button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--rosa-escuro);
+    display: flex;
+    align-items: center;
+}
+
+/* Três pontinhos de configuração */
+.config {
+    position: relative;
+}
+
+.config button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--preto-suave);
+    padding: 6px;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.config button:hover {
+    background-color: var(--rosa-suave);
+}
+
+.menu-config {
+    display: none;
+    position: absolute;
+    top: 45px;
+    right: 0;
+    background-color: var(--branco);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 8px 0;
+    min-width: 160px;
+    z-index: 10;
+}
+
+.menu-config.ativo {
+    display: block;
+}
+
+.menu-config a {
+    display: block;
+    padding: 10px 18px;
+    text-decoration: none;
+    color: var(--cinza-texto);
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.menu-config a:hover {
+    background-color: var(--rosa-suave);
+    color: var(--rosa-escuro);
+}
+
+/* ==========================================================
+   CAPA
+   ========================================================== */
+.capa {
+    background: linear-gradient(135deg, var(--rosa-suave) 0%, var(--off-white) 100%);
+    padding: 80px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    min-height: 80vh;
+}
+
+.capa-conteudo {
+    max-width: 550px;
+}
+
+.capa-etiqueta {
+    display: inline-block;
+    background-color: var(--dourado);
+    color: var(--branco);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.capa-titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 68px;
+    color: var(--preto-suave);
+    line-height: 1.1;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.capa-subtitulo {
+    font-size: 18px;
+    color: var(--cinza-claro);
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.capa-autor {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 20px 25px;
+    border-left: 4px solid var(--dourado);
+    border-radius: 6px;
+    margin-bottom: 30px;
+}
+
+.capa-autor p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+.botao-capa {
+    display: inline-block;
+    background-color: var(--rosa-escuro);
+    color: var(--branco);
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(201, 123, 139, 0.4);
+}
+
+.botao-capa:hover {
+    background-color: var(--preto-suave);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(201, 123, 139, 0.5);
+}
+
+.capa-imagem img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(201, 123, 139, 0.25);
+}
+
+/* ==========================================================
+   CORPO / MAIN
+   ========================================================== */
+.corpo {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+
+.introducao {
+    text-align: center;
+    margin-bottom: 80px;
+    padding: 40px;
+    background-color: var(--branco);
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+}
+
+.introducao h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--preto-suave);
+    margin-bottom: 15px;
+}
+
+/* Tópicos */
+.topico {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 40px;
+    margin-bottom: 80px;
+    align-items: start;
+}
+
+.topico-numero {
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    color: var(--dourado);
+    font-weight: 700;
+    line-height: 1;
+    text-align: right;
+    opacity: 0.9;
+}
+
+.topico-conteudo {
+    background-color: var(--branco);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+}
+
+.topico-conteudo h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: var(--preto-suave);
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--rosa-suave);
+}
+
+.topico-conteudo h4 {
+    color: var(--rosa-escuro);
+    font-size: 18px;
+    margin: 25px 0 12px 0;
+    font-weight: 600;
+}
+
+.topico-imagem {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.topico-conteudo p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.topico-conteudo ul,
+.topico-conteudo ol {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.topico-conteudo li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.topico-conteudo strong {
+    color: var(--rosa-escuro);
+}
+
+/* Lista de benefícios em cards */
+.lista-beneficios {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.card-beneficio {
+    background-color: var(--off-white);
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 3px solid var(--dourado);
+    transition: transform 0.3s ease;
+}
+
+.card-beneficio:hover {
+    transform: translateY(-5px);
+}
+
+.card-beneficio h4 {
+    color: var(--rosa-escuro);
+    font-size: 16px;
+    margin-bottom: 8px;
+    margin-top: 0;
+}
+
+.card-beneficio p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.aviso {
+    background-color: var(--rosa-suave);
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid var(--rosa-escuro);
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Conclusão */
+.conclusao {
+    background: linear-gradient(135deg, var(--rosa-escuro) 0%, var(--preto-suave) 100%);
+    color: var(--branco);
+    padding: 50px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.conclusao h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: var(--dourado-claro);
+}
+
+.conclusao p {
+    font-size: 16px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* ==========================================================
+   RODAPÉ
+   ========================================================== */
+.rodape {
+    background-color: var(--preto-suave);
+    color: var(--branco);
+    padding-top: 60px;
+    margin-top: 60px;
+}
+
+.rodape-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 40px 40px 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.rodape-coluna h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dourado);
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.rodape-coluna p,
+.rodape-coluna li {
+    color: #d4c8cc;
+    font-size: 14px;
+    margin-bottom: 8px;
+    line-height: 1.8;
+}
+
+.rodape-coluna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rodape-coluna ul li::before {
+    content: '✦ ';
+    color: var(--dourado);
+}
+
+.rodape-final {
+    background-color: #1a1416;
+    padding: 20px 40px;
+    text-align: center;
+    font-size: 13px;
+    color: #a89ba0;
+    margin-top: 20px;
+}
+
+/* ==========================================================
+   PESQUISA - Destaque de resultados
+   ========================================================== */
+.destaque-pesquisa {
+    background-color: #fff2a8 !important;
+    color: #2d2428 !important;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-weight: 600;
+}
+
+/* ==========================================================
+   RESPONSIVO
+   ========================================================== */
+@media (max-width: 900px) {
+    .cabecalho {
+        padding: 15px 20px;
+    }
+    .menu-nav {
+        display: none;
+    }
+    .capa {
+        grid-template-columns: 1fr;
+        padding: 50px 20px;
+        text-align: center;
+    }
+    .capa-titulo {
+        font-size: 44px;
+    }
+    .capa-conteudo {
+        margin: 0 auto;
+    }
+    .capa-imagem img {
+        height: 300px;
+    }
+    .corpo {
+        padding: 40px 20px;
+    }
+    .topico {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .topico-numero {
+        text-align: left;
+        font-size: 50px;
+    }
+    .topico-conteudo {
+        padding: 25px;
+    }
+    .lista-beneficios {
+        grid-template-columns: 1fr;
+    }
+    .rodape-conteudo {
+        grid-template-columns: 1fr;
+        padding: 0 20px 30px 20px;
+    }
+    .pesquisa input {
+        width: 100px;
+    }
+}
+"

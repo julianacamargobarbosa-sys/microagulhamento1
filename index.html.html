@@ -1,0 +1,232 @@
+
+Action: file_editor create /app/site_microagulhamento/index.html --file-text "<!DOCTYPE html>
+<html lang=\"pt-BR\">
+<head>
+    <meta charset=\"UTF-8\">
+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
+    <title>Microagulhamento - Juliana Camargo</title>
+    <link rel=\"stylesheet\" href=\"style.css\">
+    <link href=\"https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap\" rel=\"stylesheet\">
+</head>
+<body>
+
+    <!-- ==================== CABEÇALHO ==================== -->
+    <header class=\"cabecalho">
+        <div class=\"logo\">
+            <span class=\"logo-icone\">✦</span>
+            <h1>Microagulhamento</h1>
+        </div>
+
+        <nav class=\"menu-nav\">
+            <a href=\"#capa\">Início</a>
+            <a href=\"#oque-e\">O que é</a>
+            <a href=\"#como-funciona\">Como funciona</a>
+            <a href=\"#beneficios\">Benefícios</a>
+            <a href=\"#cuidados\">Cuidados</a>
+            <a href=\"#resultados\">Resultados</a>
+        </nav>
+
+        <div class=\"acoes-cabecalho">
+            <!-- Lupa de pesquisa -->
+            <div class=\"pesquisa\">
+                <input type=\"text\" id=\"campoPesquisa\" placeholder=\"Pesquisar no site...\">
+                <button id=\"botaoLupa\" aria-label=\"Pesquisar\">
+                    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">
+                        <circle cx=\"11\" cy=\"11\" r=\"8\"></circle>
+                        <line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Três pontinhos de configuração -->
+            <div class=\"config\">
+                <button id=\"botaoConfig\" aria-label=\"Configurações\">
+                    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\">
+                        <circle cx=\"12\" cy=\"5\" r=\"2\"></circle>
+                        <circle cx=\"12\" cy=\"12\" r=\"2\"></circle>
+                        <circle cx=\"12\" cy=\"19\" r=\"2\"></circle>
+                    </svg>
+                </button>
+                <div class=\"menu-config\" id=\"menuConfig\">
+                    <a href=\"#\">Sobre o site</a>
+                    <a href=\"#\">Compartilhar</a>
+                    <a href=\"#\">Imprimir</a>
+                    <a href=\"#\">Modo escuro</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== CAPA ==================== -->
+    <section class=\"capa\" id=\"capa\">
+        <div class=\"capa-conteudo\">
+            <span class=\"capa-etiqueta\">Trabalho Escolar • Colégio Gabriel de Lara</span>
+            <h2 class=\"capa-titulo\">Microagulhamento</h2>
+            <p class=\"capa-subtitulo\">Uma técnica estética inovadora que estimula a regeneração natural da pele e transforma a autoestima.</p>
+            <div class=\"capa-autor\">
+                <p><strong>Aluna:</strong> Juliana Camargo</p>
+                <p><strong>Cidade:</strong> Matinhos - PR</p>
+            </div>
+            <a href=\"#oque-e\" class=\"botao-capa\">Começar a leitura ↓</a>
+        </div>
+        <div class=\"capa-imagem\">
+            <img src=\"https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&auto=format&fit=crop\" alt=\"Tratamento de microagulhamento\">
+        </div>
+    </section>
+
+    <!-- ==================== CORPO / INTRODUÇÃO ==================== -->
+    <main class=\"corpo\">
+
+        <section class=\"introducao\">
+            <h3>Sobre esta pesquisa</h3>
+            <p>Neste site você encontrará um estudo completo sobre o <strong>microagulhamento</strong>, um dos procedimentos estéticos mais buscados na atualidade. Dividimos o conteúdo em cinco tópicos principais para facilitar o aprendizado.</p>
+        </section>
+
+        <!-- Tópico 1: O que é -->
+        <section class=\"topico\" id=\"oque-e\">
+            <div class=\"topico-numero\">01</div>
+            <div class=\"topico-conteudo\">
+                <h3>O que é o microagulhamento?</h3>
+                <img src=\"https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&auto=format&fit=crop\" alt=\"Sessão de microagulhamento\" class=\"topico-imagem\">
+                <p>O microagulhamento, também conhecido como <em>indução percutânea de colágeno</em>, é um procedimento estético que utiliza um aparelho com pequenas agulhas — chamado <strong>Dermaroller</strong> ou <strong>Dermapen</strong> — para criar microperfurações na pele.</p>
+                <p>Essas microlesões são controladas e superficiais, e servem como um estímulo para o organismo produzir mais <strong>colágeno e elastina</strong>, substâncias fundamentais para manter a pele firme, elástica e jovem.</p>
+                <p>A técnica é realizada por profissionais especializados (dermatologistas, biomédicos e esteticistas) em clínicas de estética e consultórios médicos, sempre com produtos e materiais esterilizados.</p>
+            </div>
+        </section>
+
+        <!-- Tópico 2: Como funciona -->
+        <section class=\"topico\" id=\"como-funciona\">
+            <div class=\"topico-numero\">02</div>
+            <div class=\"topico-conteudo\">
+                <h3>Como funciona o procedimento?</h3>
+                <img src=\"https://images.unsplash.com/photo-1595425964072-1a596e0feddd?w=800&auto=format&fit=crop\" alt=\"Aparelho Dermapen\" class=\"topico-imagem\">
+                <p>O procedimento segue etapas bem definidas:</p>
+                <ol>
+                    <li><strong>Higienização:</strong> a pele é limpa profundamente para remover impurezas e oleosidade.</li>
+                    <li><strong>Anestesia tópica:</strong> aplica-se um creme anestésico para reduzir o desconforto durante a sessão.</li>
+                    <li><strong>Aplicação das microagulhas:</strong> o profissional passa o aparelho sobre a área a ser tratada, criando microcanais.</li>
+                    <li><strong>Ativos concentrados:</strong> por meio dos microcanais, ativos como ácido hialurônico, vitamina C e fatores de crescimento penetram até 80% mais na pele.</li>
+                    <li><strong>Finalização:</strong> aplica-se um produto calmante e protetor solar de alta proteção.</li>
+                </ol>
+                <p>Cada sessão dura em média <strong>40 a 60 minutos</strong>, e o intervalo entre as sessões é geralmente de 30 dias.</p>
+            </div>
+        </section>
+
+        <!-- Tópico 3: Benefícios -->
+        <section class=\"topico\" id=\"beneficios\">
+            <div class=\"topico-numero\">03</div>
+            <div class=\"topico-conteudo\">
+                <h3>Principais benefícios</h3>
+                <img src=\"https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&auto=format&fit=crop\" alt=\"Pele saudável e jovem\" class=\"topico-imagem\">
+                <p>O microagulhamento é indicado para diversas questões estéticas e é conhecido por trazer resultados visíveis. Entre os principais benefícios estão:</p>
+                <div class=\"lista-beneficios\">
+                    <div class=\"card-beneficio\">
+                        <h4>✦ Redução de rugas</h4>
+                        <p>Diminui linhas finas e rugas de expressão, especialmente ao redor dos olhos e boca.</p>
+                    </div>
+                    <div class=\"card-beneficio\">
+                        <h4>✦ Tratamento de cicatrizes</h4>
+                        <p>Muito eficaz contra cicatrizes de acne, estrias e marcas de cirurgias.</p>
+                    </div>
+                    <div class=\"card-beneficio\">
+                        <h4>✦ Uniformização da pele</h4>
+                        <p>Reduz manchas, melasmas e melhora o tom da pele.</p>
+                    </div>
+                    <div class=\"card-beneficio\">
+                        <h4>✦ Combate à flacidez</h4>
+                        <p>Estimula o colágeno, deixando a pele mais firme e elástica.</p>
+                    </div>
+                    <div class=\"card-beneficio\">
+                        <h4>✦ Poros dilatados</h4>
+                        <p>Diminui a aparência dos poros, deixando a pele mais lisa.</p>
+                    </div>
+                    <div class=\"card-beneficio\">
+                        <h4>✦ Queda de cabelo</h4>
+                        <p>No couro cabeludo, ajuda a estimular o crescimento capilar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tópico 4: Cuidados e Contraindicações -->
+        <section class=\"topico\" id=\"cuidados\">
+            <div class=\"topico-numero\">04</div>
+            <div class=\"topico-conteudo\">
+                <h3>Cuidados e contraindicações</h3>
+                <img src=\"https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&auto=format&fit=crop\" alt=\"Cuidados com a pele\" class=\"topico-imagem\">
+                <h4>Cuidados pós-procedimento:</h4>
+                <ul>
+                    <li>Evitar exposição solar por pelo menos <strong>7 dias</strong>.</li>
+                    <li>Usar <strong>protetor solar FPS 50+</strong> diariamente.</li>
+                    <li>Não usar maquiagem nas primeiras 24 horas.</li>
+                    <li>Evitar academia, sauna e piscina por 48 horas.</li>
+                    <li>Hidratar bem a pele com produtos indicados pelo profissional.</li>
+                </ul>
+                <h4>Contraindicações:</h4>
+                <ul>
+                    <li>Gestantes e lactantes.</li>
+                    <li>Pessoas com infecções ativas na pele (herpes, acne inflamada).</li>
+                    <li>Portadores de doenças autoimunes descompensadas.</li>
+                    <li>Pessoas em tratamento com <em>Roacutan</em> (esperar pelo menos 6 meses).</li>
+                    <li>Pele bronzeada ou queimada de sol.</li>
+                </ul>
+                <p class=\"aviso\"><strong>Importante:</strong> sempre consulte um profissional qualificado antes de realizar o procedimento.</p>
+            </div>
+        </section>
+
+        <!-- Tópico 5: Resultados -->
+        <section class=\"topico\" id=\"resultados\">
+            <div class=\"topico-numero\">05</div>
+            <div class=\"topico-conteudo\">
+                <h3>Resultados e duração</h3>
+                <img src=\"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&auto=format&fit=crop\" alt=\"Resultado do tratamento\" class=\"topico-imagem\">
+                <p>Os resultados do microagulhamento não são imediatos — eles aparecem gradualmente à medida que a pele produz novo colágeno. Em geral:</p>
+                <ul>
+                    <li><strong>Após a 1ª sessão:</strong> a pele fica mais iluminada e viçosa.</li>
+                    <li><strong>Após a 3ª sessão:</strong> começam a aparecer melhoras visíveis em cicatrizes, manchas e textura.</li>
+                    <li><strong>Após 4 a 6 sessões:</strong> resultado completo, com pele renovada, mais firme e uniforme.</li>
+                </ul>
+                <p>Os efeitos podem durar de <strong>1 a 2 anos</strong>, dependendo dos cuidados diários e do estilo de vida do paciente. Sessões de manutenção anuais ajudam a prolongar os resultados.</p>
+                <p>É considerado um dos procedimentos com <strong>melhor custo-benefício</strong> da estética atual, sendo menos invasivo que o laser e com recuperação mais rápida.</p>
+            </div>
+        </section>
+
+        <!-- Conclusão -->
+        <section class=\"conclusao\">
+            <h3>Conclusão</h3>
+            <p>O microagulhamento é uma técnica moderna, segura e eficiente, capaz de trazer diversos benefícios para a saúde e beleza da pele. É essencial buscar profissionais qualificados e seguir todos os cuidados pré e pós-procedimento para garantir os melhores resultados.</p>
+        </section>
+
+    </main>
+
+    <!-- ==================== RODAPÉ ==================== -->
+    <footer class=\"rodape\">
+        <div class=\"rodape-conteudo\">
+            <div class=\"rodape-coluna\">
+                <h4>Sobre o trabalho</h4>
+                <p>Site informativo desenvolvido como trabalho escolar sobre o tema <strong>Microagulhamento</strong>.</p>
+            </div>
+            <div class=\"rodape-coluna\">
+                <h4>Autora</h4>
+                <p>Juliana Camargo</p>
+                <p>Colégio Gabriel de Lara</p>
+                <p>Matinhos - Paraná</p>
+            </div>
+            <div class=\"rodape-coluna\">
+                <h4>Fontes de pesquisa</h4>
+                <ul>
+                    <li>Sociedade Brasileira de Dermatologia</li>
+                    <li>Revistas científicas de estética</li>
+                    <li>Publicações médicas online</li>
+                </ul>
+            </div>
+        </div>
+        <div class=\"rodape-final\">
+            <p>© 2025 - Juliana Camargo • Colégio Gabriel de Lara - Matinhos/PR</p>
+        </div>
+    </footer>
+
+    <script src=\"script.js\"></script>
+</body>
+</html>
+"
